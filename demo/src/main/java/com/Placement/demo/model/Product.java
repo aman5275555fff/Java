@@ -1,5 +1,6 @@
 package com.Placement.demo.model;
 
+import com.Placement.demo.DTO.ProductDTO;
 import jakarta.persistence.*;
 
 import java.util.Date;
@@ -83,4 +84,7 @@ public class Product {
         this.createdAt = createdAt;
         return this;
     }
+
+
+
 }
