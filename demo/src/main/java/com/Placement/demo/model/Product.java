@@ -1,12 +1,11 @@
 package com.Placement.demo.model;
 
-import com.Placement.demo.DTO.ProductDTO;
 import jakarta.persistence.*;
 
 import java.util.Date;
 
 @Entity
-@Table (name = "products")
+@Table (name = "templates/products")
 public class Product {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

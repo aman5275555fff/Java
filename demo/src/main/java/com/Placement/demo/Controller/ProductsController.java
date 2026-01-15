@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @Controller
-@RequestMapping("/index")
+@RequestMapping("/products")
 public class ProductsController {
 
     @Autowired
@@ -24,15 +24,15 @@ public class ProductsController {
     @GetMapping({"", "/"})
     public String ShowProductList(Model model) {
         List<Product> products = repo.findAll();
-        model.addAttribute("products", products);
-        return "index";
+        model.addAttribute("templates/products", products);
+        return "/products/index";
     }
 
     @GetMapping("/create")
     public String showCreatePage(Model model) {
         ProductDTO productDTO = new ProductDTO();
         model.addAttribute("productDTO", productDTO);
-        return "createProduct";
+        return "products/createProduct";
     }
 
 
