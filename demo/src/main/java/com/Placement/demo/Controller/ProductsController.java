@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @Controller
-@RequestMapping("/products")
+@RequestMapping("/index")
 public class ProductsController {
 
     @Autowired
@@ -32,7 +32,7 @@ public class ProductsController {
     public String showCreatePage(Model model) {
         ProductDTO productDTO = new ProductDTO();
         model.addAttribute("productDTO", productDTO);
-        return "products/createProduct";
+        return "createProduct";
     }
 
 
@@ -40,7 +40,7 @@ public class ProductsController {
     public  String createProduct(
             @Valid @ModelAttribute ProductDTO productDto,
             BindingResult result) {
-        return "redirect:/products";
+        return "redirect:/index";
     }
 
 //    @GetMapping("/edit")

@@ -4,6 +4,8 @@ import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.Size;
 
+import java.util.Date;
+
 public class ProductDTO {
 
 
@@ -22,6 +24,7 @@ public class ProductDTO {
         @Size(min = 10, message = "The description should be at least 10 characters")
         @Size(max = 2000, message = "The description cannot exceed 2000 characters")
         private String description;
+       private Date createdAt;
 
     public String getName() {
         return name;
